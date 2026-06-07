@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8"><title>행성 중력 실험실</title><link rel="stylesheet" href="../css/style.css"></head>
+<body>
+    <header><h1>3.1 행성 중력과 천체 질량 측정</h1><p><a href="../index.html" style="color:white;">[🏠 홈으로]</a></p></header>
+    <div class="container">
+        <div style="background:#e9ecef; padding:15px; border-radius:8px; margin-bottom:15px;">
+            <label>궤도 반지름 (r): <input type="range" id="radius" min="80" max="180" value="120"></label>
+            <button id="calcBtn" class="btn">공전시키기</button>
+        </div>
+        <div class="sim-canvas-box"><canvas id="canvas3" width="800" height="400" style="background:#050510; display:block; width:100%;"></canvas></div>
+        <h3 id="txt3" style="color:#1e3d59; margin-top:10px;">반지름에 따른 중심 행성의 유도 질량(M)이 실시간 연산됩니다.</h3>
+    </div>
+    <script src="sim3.js"></script>
+</body>
+</html>

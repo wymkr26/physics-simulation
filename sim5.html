@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8"><title>정전기 실험실</title><link rel="stylesheet" href="../css/style.css"></head>
+<body>
+    <header><h1>3.2 전기장 마찰 정전기와 물줄기 편향 실험</h1><p><a href="../index.html" style="color:white;">[🏠 홈으로]</a></p></header>
+    <div class="container">
+        <div style="background:#e9ecef; padding:15px; border-radius:8px; margin-bottom:15px;">
+            <label>풍선의 대전 전하량 (Q): <input type="range" id="charge" min="0" max="100" value="40"></label>
+        </div>
+        <div class="sim-canvas-box"><canvas id="canvas5" width="800" height="400" style="background:#fff; display:block; width:100%;"></canvas></div>
+        <h3 id="txt5" style="color:#1e3d59; margin-top:10px;">풍선을 가까이 가져가면 정전기 유도 현상으로 중성 물줄기가 휘어집니다.</h3>
+    </div>
+    <script src="sim5.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>2.1 운동량과 충돌 실험실</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="sim1.css">
+</head>
+<body>
+    <header>
+        <h1>2.1 운동량과 충돌 시뮬레이션</h1>
+        <p><a href="../index.html" style="color:white; text-decoration:underline;">[메인 홈으로 가기]</a></p>
+    </header>
+    <div class="container">
+        <div class="control-panel">
+            <h3>실험 조건 설정</h3>
+            <label>물체 A 질량(kg): <input type="number" id="massA" value="2" min="1" max="10"></label>
+            <label>물체 A 속도(m/s): <input type="number" id="veloA" value="4" min="-5" max="5"></label>
+            <br><br>
+            <label>물체 B 질량(kg): <input type="number" id="massB" value="3" min="1" max="10"></label>
+            <label>물체 B 속도(m/s): <input type="number" id="veloB" value="-2" min="-5" max="5"></label>
+            <br><br>
+            <label>충돌 종류: 
+                <select id="collisionType">
+                    <option value="elastic">완전 탄성 충돌 (튕겨나감)</option>
+                    <option value="inelastic">완전 비탄성 충돌 (한 덩어리)</option>
+                </select>
+            </label>
+            <br><br>
+            <button id="startBtn" class="btn">실험 시작</button>
+            <button id="resetBtn" class="btn" style="background:#6c757d;">초기화</button>
+        </div>
+        <br>
+        <div class="sim-canvas-box">
+            <canvas id="canvas1" width="800" height="200"></canvas>
+        </div>
+        <div id="resultText" style="margin-top:15px; font-weight:bold; color:#1e3d59;"></div>
+    </div>
+    <script src="sim1.js"></script>
+</body>
+</html>

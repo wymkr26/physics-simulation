@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8"><title>탈출 속도 실험실</title><link rel="stylesheet" href="../css/style.css"></head>
+<body>
+    <header><h1>3.1 중력장 탈출 속도(Escape Velocity) 실험</h1><p><a href="../index.html" style="color:white;">[🏠 홈으로]</a></p></header>
+    <div class="container">
+        <div style="background:#e9ecef; padding:15px; border-radius:8px; margin-bottom:15px;">
+            <label>발사 초기속도 (v): <input type="number" id="escV" value="8" min="1" max="15"> m/s</label>
+            <button id="launchBtn" class="btn">로켓 발사</button> <button id="resetBtn" class="btn" style="background:#6c757d;">리셋</button>
+        </div>
+        <div class="sim-canvas-box"><canvas id="canvas4" width="800" height="400" style="background:#0a0a1a; display:block; width:100%;"></canvas></div>
+        <h3 id="txt4" style="color:#1e3d59; margin-top:10px;">임계 탈출 속도값(11m/s)보다 낮으면 중력장에 다시 이끌려 추락합니다.</h3>
+    </div>
+    <script src="sim4.js"></script>
+</body>
+</html>

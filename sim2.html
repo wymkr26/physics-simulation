@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>2.2 계의 에너지 분석 실험실</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="sim2.css">
+</head>
+<body>
+    <header>
+        <h1>2.2 역학적 에너지 변환 시뮬레이션</h1>
+        <p><a href="../index.html" style="color:white; text-decoration:underline;">[메인 홈으로 가기]</a></p>
+    </header>
+    <div class="container">
+        <div class="control-panel">
+            <h3>낙하 실험 제어</h3>
+            <label>시작 높이 설정: <input type="range" id="heightSlider" min="50" max="300" value="250"></label>
+            <label>공기 저항(마찰): <input type="checkbox" id="frictionCheck"></label>
+            <br><br>
+            <button id="dropBtn" class="btn">자유 낙하 시킬기</button>
+            <button id="resetBtn2" class="btn" style="background:#6c757d;">다시 세팅</button>
+        </div>
+        <br>
+        <div class="sim-layout">
+            <div class="sim-canvas-box" style="flex:2;">
+                <canvas id="canvas2" width="500" height="400"></canvas>
+            </div>
+            <div class="energy-dashboard" style="flex:1;">
+                <h4>실시간 에너지 실측계 (J)</h4>
+                <div class="bar-container"><div id="keBar" class="bar ke">KE: 0J</div></div>
+                <div class="bar-container"><div id="peBar" class="bar pe">PE: 0J</div></div>
+                <div class="bar-container"><div id="teBar" class="bar te">Thermal: 0J</div></div>
+            </div>
+        </div>
+    </div>
+    <script src="sim2.js"></script>
+</body>
+</html>

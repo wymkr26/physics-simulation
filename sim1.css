@@ -1,0 +1,8 @@
+.control-panel {
+    background: #e9ecef;
+    padding: 20px;
+    border-radius: 8px;
+}
+.control-panel label { margin-right: 15px; font-weight: bold; }
+.control-panel input, .control-panel select { padding: 5px; border-radius: 4px; border: 1px solid #ccc; }
+canvas { display: block; background: #fafafa; width: 100%; height: auto; }
